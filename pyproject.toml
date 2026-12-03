@@ -1,0 +1,16 @@
+[project]
+name = "inj-guard"
+version = "0.1.0"
+description = "Prompt-injection and jailbreak detection for LLM apps: signature, encoding, structural and indirect-injection layers with per-layer attribution."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.3"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["."]
